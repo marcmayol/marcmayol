@@ -73,7 +73,6 @@ Claude Code. Se añade una vez y cada plugin se instala con un comando, sin paso
 | | Proyecto | Qué es |
 |---|---|---|
 | 🐉 | **[EsDrac](https://github.com/marcmayol/EsDrac)** | El **primer LLM que habla mallorquí** (*es, sa, ses*), no solo catalán estándar. Qwen2.5-7B abliterado + LoRA, des-censurado y con *tool-calling*. [Modelo en HF ↗](https://huggingface.co/natzx94/EsDrac-v1-7B) |
-| 🍽️ | **[Balùa](https://github.com/marcmayol/balua)** | Cuenta las **calorías de un plato desde una foto, 100 % en el móvil**. Qwen2.5-VL-3B destilado (7B→3B) corriendo con llama.cpp. Sin nube, sin subir tus fotos. |
 | 🍳 | **[On-Device AI Cookbook](https://github.com/marcmayol/on-device-ai-cookbook)** | Recetas **probadas en la práctica** para entrenar y desplegar IA en local: Blackwell, litert-torch, abliteration, cuantización. Con los errores y los *fixes* reales. |
 
 ## 🤝 Contribuciones open source
@@ -81,6 +80,8 @@ Claude Code. Se añade una vez y cada plugin se instala con un comando, sin paso
 | | Repo | Contribución |
 |---|---|---|
 | <img src="https://github.com/microsoft.png" width="20"> | **[microsoft/agent-governance-toolkit](https://github.com/microsoft/agent-governance-toolkit)** | Traducción al **español** del README y el Quickstart, integrada en la web de docs. [#3673 ↗](https://github.com/microsoft/agent-governance-toolkit/pull/3673) ![Merged](https://img.shields.io/badge/PR-merged-8957e5?style=flat-square&logo=github) |
+| <img src="https://github.com/ericrisco.png" width="20"> | **[ericrisco/embeddinggemma2-localsearch](https://github.com/ericrisco/embeddinggemma2-localsearch)** | Arreglos para **Windows** (el índice petaba al guardar), reindexado incremental y coincidencia exacta de códigos en la búsqueda. [#1 ↗](https://github.com/ericrisco/embeddinggemma2-localsearch/pull/1) ![Merged](https://img.shields.io/badge/PR-merged-8957e5?style=flat-square&logo=github) |
+| <img src="https://github.com/NVIDIA-Medtech.png" width="20"> | **[NVIDIA-Medtech/NV-Reason-CT](https://github.com/NVIDIA-Medtech/NV-Reason-CT)** | Traducción al **español** del README. [#12 ↗](https://github.com/NVIDIA-Medtech/NV-Reason-CT/pull/12) ![Open](https://img.shields.io/badge/PR-abierta-238636?style=flat-square&logo=github) |
 
 ## 🛠️ En qué trabajo
 
